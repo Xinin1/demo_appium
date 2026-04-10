@@ -1,0 +1,9 @@
+platformName: "Android"
+platformVersion: "12"
+deviceName: "783f16b6"
+appPackage: "com.lufei.app"
+appActivity: "com.pico.live.app.entrance.MainActivity"
+noReset: true
+unicodeKeyboard: true
+resetKeyboard: true
+appiumServer: "http://127.0.0.1:4723"

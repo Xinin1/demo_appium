@@ -1,0 +1,40 @@
+2026-04-10 19:30:45,505 - 初始化驱动 - INFO - ----------正在获取配置中----------
+2026-04-10 19:30:45,508 - 初始化驱动 - INFO - 获取配置{'platformName': 'Android', 'platformVersion': '12', 'deviceName': '783f16b6', 'appPackage': 'com.lufei.app', 'appActivity': 'com.pico.live.app.entrance.MainActivity', 'noReset': True, 'unicodeKeyboard': True, 'resetKeyboard': True},url:http://127.0.0.1:4723
+2026-04-10 19:31:53,580 - 初始化驱动 - INFO - ----------正在获取配置中----------
+2026-04-10 19:31:53,580 - 初始化驱动 - INFO - 获取配置{'platformName': 'Android', 'platformVersion': '12', 'deviceName': '783f16b6', 'appPackage': 'com.lufei.app', 'appActivity': 'com.pico.live.app.entrance.MainActivity', 'noReset': True, 'unicodeKeyboard': True, 'resetKeyboard': True},url:http://127.0.0.1:4723
+2026-04-10 19:32:54,775 - 初始化驱动 - INFO - ----------正在获取配置中----------
+2026-04-10 19:32:54,776 - 初始化驱动 - INFO - 获取配置{'platformName': 'Android', 'platformVersion': '12', 'deviceName': '783f16b6', 'appPackage': 'com.lufei.app', 'appActivity': 'com.pico.live.app.entrance.MainActivity', 'noReset': True, 'unicodeKeyboard': True, 'resetKeyboard': True},url:http://127.0.0.1:4723
+2026-04-10 19:32:58,561 - 初始化驱动 - INFO - 驱动初始化失败：name 'device' is not defined
+2026-04-10 19:33:46,744 - 初始化驱动 - INFO - ----------正在获取配置中----------
+2026-04-10 19:33:46,744 - 初始化驱动 - INFO - 获取配置{'platformName': 'Android', 'platformVersion': '12', 'deviceName': '6ER9K23B09002310', 'appPackage': 'com.lufei.app', 'appActivity': 'com.pico.live.app.entrance.MainActivity', 'noReset': True, 'unicodeKeyboard': True, 'resetKeyboard': True},url:http://127.0.0.1:4723
+2026-04-10 19:33:50,468 - 初始化驱动 - INFO - 驱动初始化失败：name 'device' is not defined
+2026-04-10 19:42:30,385 - 初始化驱动 - INFO - ----------正在获取配置中----------
+2026-04-10 19:42:30,385 - 初始化驱动 - INFO - 获取配置{'platformName': 'Android', 'platformVersion': '12', 'deviceName': '6ER9K23B09002310', 'appPackage': 'com.lufei.app', 'appActivity': 'com.pico.live.app.entrance.MainActivity', 'noReset': True, 'unicodeKeyboard': True, 'resetKeyboard': True},url:http://127.0.0.1:4723
+2026-04-10 19:42:33,898 - 初始化驱动 - INFO - 驱动初始化成功：com.lufei.app
+2026-04-10 19:49:30,096 - 初始化驱动 - INFO - ----------正在获取配置中----------
+2026-04-10 19:49:30,096 - 初始化驱动 - INFO - 获取配置{'platformName': 'Android', 'platformVersion': '12', 'deviceName': '6ER9K23B09002310', 'appPackage': 'com.lufei.app', 'appActivity': 'com.pico.live.app.entrance.MainActivity', 'noReset': True, 'unicodeKeyboard': True, 'resetKeyboard': True},url:http://127.0.0.1:4723
+2026-04-10 19:49:33,762 - 初始化驱动 - INFO - 驱动初始化成功：com.lufei.app
+2026-04-10 19:51:02,004 - 初始化驱动 - INFO - ----------正在获取配置中----------
+2026-04-10 19:51:02,004 - 初始化驱动 - INFO - 获取配置{'platformName': 'Android', 'platformVersion': '12', 'deviceName': '6ER9K23B09002310', 'appPackage': 'com.lufei.app', 'appActivity': 'com.pico.live.app.entrance.MainActivity', 'noReset': True, 'unicodeKeyboard': True, 'resetKeyboard': True},url:http://127.0.0.1:4723
+2026-04-10 19:51:05,416 - 初始化驱动 - INFO - 驱动初始化成功：com.lufei.app
+2026-04-10 19:52:03,625 - 初始化驱动 - INFO - ----------正在获取配置中----------
+2026-04-10 19:52:03,625 - 初始化驱动 - INFO - 获取配置{'platformName': 'Android', 'platformVersion': '12', 'deviceName': '6ER9K23B09002310', 'appPackage': 'com.lufei.app', 'appActivity': 'com.pico.live.app.entrance.MainActivity', 'noReset': True, 'unicodeKeyboard': True, 'resetKeyboard': True},url:http://127.0.0.1:4723
+2026-04-10 19:52:07,341 - 初始化驱动 - INFO - 驱动初始化成功：com.lufei.app
+2026-04-10 19:56:44,048 - 初始化驱动 - INFO - ----------正在获取配置中----------
+2026-04-10 19:56:44,048 - 初始化驱动 - INFO - 获取配置{'platformName': 'Android', 'platformVersion': '12', 'deviceName': '6ER9K23B09002310', 'appPackage': 'com.lufei.app', 'appActivity': 'com.pico.live.app.entrance.MainActivity', 'noReset': True, 'unicodeKeyboard': True, 'resetKeyboard': True},url:http://127.0.0.1:4723
+2026-04-10 19:56:47,676 - 初始化驱动 - INFO - 驱动初始化成功：com.lufei.app
+2026-04-10 20:07:14,050 - 初始化驱动 - INFO - ----------正在获取配置中----------
+2026-04-10 20:07:14,050 - 初始化驱动 - INFO - 获取配置{'platformName': 'Android', 'platformVersion': '12', 'deviceName': '6ER9K23B09002310', 'appPackage': 'com.lufei.app', 'appActivity': 'com.pico.live.app.entrance.MainActivity', 'noReset': True, 'unicodeKeyboard': True, 'resetKeyboard': True},url:http://127.0.0.1:4723
+2026-04-10 20:07:17,801 - 初始化驱动 - INFO - 驱动初始化成功：com.lufei.app
+2026-04-10 20:09:18,976 - 初始化驱动 - INFO - ----------正在获取配置中----------
+2026-04-10 20:09:18,976 - 初始化驱动 - INFO - 获取配置{'platformName': 'Android', 'platformVersion': '12', 'deviceName': '6ER9K23B09002310', 'appPackage': 'com.lufei.app', 'appActivity': 'com.pico.live.app.entrance.MainActivity', 'noReset': True, 'unicodeKeyboard': True, 'resetKeyboard': True},url:http://127.0.0.1:4723
+2026-04-10 20:09:22,575 - 初始化驱动 - INFO - 驱动初始化成功：com.lufei.app
+2026-04-10 20:11:04,022 - 初始化驱动 - INFO - ----------正在获取配置中----------
+2026-04-10 20:11:04,023 - 初始化驱动 - INFO - 获取配置{'platformName': 'Android', 'platformVersion': '12', 'deviceName': '6ER9K23B09002310', 'appPackage': 'com.lufei.app', 'appActivity': 'com.pico.live.app.entrance.MainActivity', 'noReset': True, 'unicodeKeyboard': True, 'resetKeyboard': True},url:http://127.0.0.1:4723
+2026-04-10 20:11:07,568 - 初始化驱动 - INFO - 驱动初始化成功：com.lufei.app
+2026-04-10 20:18:17,349 - 初始化驱动 - INFO - ----------正在获取配置中----------
+2026-04-10 20:18:17,349 - 初始化驱动 - INFO - 获取配置{'platformName': 'Android', 'platformVersion': '12', 'deviceName': '6ER9K23B09002310', 'appPackage': 'com.lufei.app', 'appActivity': 'com.pico.live.app.entrance.MainActivity', 'noReset': True, 'unicodeKeyboard': True, 'resetKeyboard': True},url:http://127.0.0.1:4723
+2026-04-10 20:18:21,036 - 初始化驱动 - INFO - 驱动初始化成功：com.lufei.app
+2026-04-10 20:20:30,369 - 初始化驱动 - INFO - ----------正在获取配置中----------
+2026-04-10 20:20:30,369 - 初始化驱动 - INFO - 获取配置{'platformName': 'Android', 'platformVersion': '12', 'deviceName': '6ER9K23B09002310', 'appPackage': 'com.lufei.app', 'appActivity': 'com.pico.live.app.entrance.MainActivity', 'noReset': True, 'unicodeKeyboard': True, 'resetKeyboard': True},url:http://127.0.0.1:4723
+2026-04-10 20:20:33,942 - 初始化驱动 - INFO - 驱动初始化成功：com.lufei.app
